@@ -1,0 +1,46 @@
+{
+  "entities": [
+    {
+      "entity_id": "solid_wall",
+      "category": "solid",
+      "blast_destructible": false,
+      "is_fatal": false,
+      "param_a": 0.0
+    },
+    {
+      "entity_id": "cracked_wall",
+      "category": "breach_target",
+      "blast_destructible": true,
+      "is_fatal": false,
+      "param_a": 0.0
+    },
+    {
+      "entity_id": "hazard_hatch",
+      "category": "breach_target",
+      "blast_destructible": true,
+      "is_fatal": false,
+      "param_a": 0.0
+    },
+    {
+      "entity_id": "bomb_pickup",
+      "category": "pickup",
+      "blast_destructible": false,
+      "is_fatal": false,
+      "param_a": 1.0
+    },
+    {
+      "entity_id": "gem_pickup",
+      "category": "pickup",
+      "blast_destructible": false,
+      "is_fatal": false,
+      "param_a": 1.0
+    },
+    {
+      "entity_id": "arrow_trap",
+      "category": "hazard",
+      "blast_destructible": false,
+      "is_fatal": true,
+      "param_a": 2.5
+    }
+  ]
+}

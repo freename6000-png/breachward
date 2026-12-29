@@ -1,0 +1,12 @@
+{
+  "stages": [
+    {
+      "room_id": 1,
+      "sector_name": "ENTRY CHAMBER",
+      "sector_theme": "DREAM_BRICK",
+      "default_bombs": 1,
+      "time_limit_sec": 0.0,
+      "release": true
+    }
+  ]
+}
