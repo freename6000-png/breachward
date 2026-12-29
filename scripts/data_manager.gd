@@ -60,3 +60,16 @@ func get_max_room_id() -> int:
 		if int(k) > max_id:
 			max_id = int(k)
 	return max_id
+
+func save_room_data(room_id: int, data: Dictionary) -> bool:
+	var path := "res://data/rooms/room_%02d.json" % room_id
+	var file := FileAccess.open(path, FileAccess.WRITE)
+	if file == null:
+		# Fallback to user:// if res:// is read-only (e.g. exported build)
+		path = "user://room_%02d.json" % room_id
+		file = FileAccess.open(path, FileAccess.WRITE)
+	if file == null:
+		push_error("Failed to save room data for room %d" % room_id)
+		return false
+	file.store_string(JSON.stringify(data, "  "))
+	return true
