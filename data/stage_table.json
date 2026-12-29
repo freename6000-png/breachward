@@ -4,7 +4,23 @@
       "room_id": 1,
       "sector_name": "ENTRY CHAMBER",
       "sector_theme": "DREAM_BRICK",
-      "default_bombs": 1,
+      "default_bombs": 3,
+      "time_limit_sec": 0.0,
+      "release": true
+    },
+    {
+      "room_id": 2,
+      "sector_name": "POWDER VAULT",
+      "sector_theme": "DREAM_BRICK",
+      "default_bombs": 3,
+      "time_limit_sec": 0.0,
+      "release": true
+    },
+    {
+      "room_id": 3,
+      "sector_name": "WATCHING ABYSS",
+      "sector_theme": "CLOCKWORK",
+      "default_bombs": 4,
       "time_limit_sec": 0.0,
       "release": true
     }

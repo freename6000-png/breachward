@@ -8,6 +8,13 @@
       "param_a": 0.0
     },
     {
+      "entity_id": "soft_brick",
+      "category": "breakable",
+      "blast_destructible": true,
+      "is_fatal": false,
+      "param_a": 0.0
+    },
+    {
       "entity_id": "cracked_wall",
       "category": "breach_target",
       "blast_destructible": true,
@@ -20,6 +27,13 @@
       "blast_destructible": true,
       "is_fatal": false,
       "param_a": 0.0
+    },
+    {
+      "entity_id": "powder_keg",
+      "category": "chain",
+      "blast_destructible": true,
+      "is_fatal": false,
+      "param_a": 0.3
     },
     {
       "entity_id": "bomb_pickup",
@@ -38,9 +52,23 @@
     {
       "entity_id": "arrow_trap",
       "category": "hazard",
+      "blast_destructible": true,
+      "is_fatal": false,
+      "param_a": 2.4
+    },
+    {
+      "entity_id": "watching_eye",
+      "category": "hazard",
+      "blast_destructible": false,
+      "is_fatal": false,
+      "param_a": 4.0
+    },
+    {
+      "entity_id": "spikes",
+      "category": "hazard",
       "blast_destructible": false,
       "is_fatal": true,
-      "param_a": 2.5
+      "param_a": 0.0
     }
   ]
 }
